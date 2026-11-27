@@ -1,0 +1,60 @@
+:root {
+  --teal: #194c49;
+  --cream: #fff8ee;
+  --blush: #e8a0b4;
+  --sunshine: #f2b705;
+}
+body {
+  color: var(--teal);
+  background: var(--cream);
+  font-family: Nunito, system-ui, sans-serif;
+  font-size: 16px;
+}
+.container-fluid { padding: 0; }
+.brand { background: #2f7f7b; color: white; padding: 26px clamp(16px, 4vw, 60px); }
+.brand p { margin: 0; font-weight: 700; }
+.brand h1 { margin: 4px 0 0; font-weight: 800; }
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(245px, 310px) minmax(0, 1fr);
+  gap: 24px;
+  max-width: 1440px;
+  margin: auto;
+  padding: clamp(12px, 3vw, 36px);
+  align-items: start;
+}
+.settings, .panel-card { border: 1px solid var(--teal); border-radius: 12px; padding: clamp(12px, 2vw, 24px); }
+.settings { background: var(--blush); }
+.panel-card { margin-bottom: 20px; }
+h2 { margin: 0 0 14px; font-size: 23px; font-weight: 800; }
+legend { color: inherit; border-color: var(--teal); font-size: 18px; font-weight: 700; }
+.form-control, .input-group-addon { color: var(--teal); background: white; border-color: var(--teal); }
+.form-control::placeholder { color: var(--teal); opacity: 1; }
+.btn, .btn-default, .btn-file, .btn:hover, .btn:focus, .btn-default:active {
+  color: var(--teal);
+  background: var(--sunshine);
+  border: 1px solid var(--teal);
+  min-height: 34px;
+  font-weight: 700;
+}
+a, a:hover, a:focus, .shiny-output-error-validation { color: var(--teal); }
+:focus-visible, .form-control:focus, .btn-file:focus-within { outline: 3px solid var(--teal); outline-offset: 2px; }
+.brand :focus-visible { outline-color: white; }
+.skip-link { position: absolute; top: 6px; left: 6px; padding: 8px; background: white; z-index: 10; }
+.skip-link:not(:focus) { clip-path: inset(50%); }
+#record { margin-top: 4px; }
+#save_timeline { margin-bottom: 16px; }
+summary { min-height: 28px; padding-block: 4px; font-weight: 700; cursor: pointer; }
+.shiny-table > thead > tr > th, .shiny-table > tbody > tr > td { white-space: normal; }
+.shiny-table { width: 100%; }
+#file_status, #review_status { font-weight: 700; }
+#review_status { margin-block: 8px; }
+.datepicker table tr td, .datepicker table tr th { color: var(--teal); }
+.datepicker table tr td.old, .datepicker table tr td.new,
+.datepicker table tr td.disabled { color: var(--teal); }
+.datepicker table tr td.active.active, .datepicker table tr td.active:hover.active,
+.datepicker table tr td.selected, .datepicker table tr td.selected:hover {
+  color: white; background: var(--teal); text-shadow: none;
+}
+.datepicker table tr td.range { color: var(--teal); background: var(--cream); }
+@media (max-width: 720px) { .workspace { grid-template-columns: minmax(0, 1fr); } }
